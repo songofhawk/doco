@@ -12,6 +12,8 @@ MCP server, so agents read and write your knowledge base as safely as a careful 
 - **CLI:** `npm i -g doco-agent-cli && doco login`
 - **npm:** [doco-agent-cli](https://www.npmjs.com/package/doco-agent-cli) · **API docs:** [doco.page/api-docs](https://doco.page/api-docs/)
 
+[![songofhawk/doco MCP server](https://glama.ai/mcp/servers/songofhawk/doco/badges/score.svg)](https://glama.ai/mcp/servers/songofhawk/doco)
+
 ### Claude Code Plugin Marketplace
 
 ```text
