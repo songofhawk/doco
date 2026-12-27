@@ -2,7 +2,7 @@
 
 > 📖 [中文版](README.zh-CN.md)
 
-**The document space where humans and AI agents write together.** An open-source rich-text
+**The document space where humans and AI agents write together.** An source-available rich-text
 collaborative editor that puts your data back in your hands — and treats your AI agents with
 the same care: block-level stable addressing, optimistic concurrency control, and a 29-tool
 MCP server, so agents read and write your knowledge base as safely as a careful human editor.
@@ -328,4 +328,4 @@ Use the upload button beside the knowledge-base heading to import a whole knowle
 
 ## License
 
-MIT
+[MIT + No Capture (MITNC-1.1)](LICENSE)

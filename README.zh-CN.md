@@ -2,7 +2,7 @@
 
 > 📖 [English](README.md)
 
-人与 Agent 的文档空间——一个把数据交回你手上的开源富文本协同编辑器。块级稳定寻址、乐观并发、29 工具 MCP 服务器，让 AI Agent 像内行一样安全读写你的知识库；实时协同、知识库管理、文本绘图、电子表格与多格式导出一应俱全。
+人与 Agent 的文档空间——一个把数据交回你手上的源码可见的富文本协同编辑器。块级稳定寻址、乐观并发、29 工具 MCP 服务器，让 AI Agent 像内行一样安全读写你的知识库；实时协同、知识库管理、文本绘图、电子表格与多格式导出一应俱全。
 
 ![](docs/assets/readme/product-editor.png)
 
@@ -283,4 +283,4 @@ curl http://localhost:8000/api/kb/{id}/export.zip
 
 ## License
 
-MIT
+[MIT + No Capture (MITNC-1.1)](LICENSE)
